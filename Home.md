@@ -6,9 +6,3 @@ Why think outside the box when you can simply redefine its parameters? You’ve 
 Languages? I speak them all. Some fluently, some I pretend to know until they start talking back. We’ve got C#, JavaScript, Python, and a few others who hang around just to keep things interesting. Don’t expect conformity here — the code is as dynamic as my breakfast choices, and probably just as experimental.
 
 You’ll find projects that range from "Why hasn’t anyone thought of this before?" to "Why on Earth would anyone think of this?"
-
-### Commander: You’ve Heard of Commanders. Now Meet THE Commander.
-For those of you who really want to get lost in the trenches, check out [Commander](https://sparcmx.com/commander). It’s the tool you didn’t know you needed, and maybe still don’t, but that won’t stop you from diving in. Or will it? Cue suspenseful music.
-
-### Follow Me. I Dare You. [@sparcmx on X](https://x.com/sparcmx).
-Warning: My Twitter (I refuse to call it “X”) feed is a chaotic blend of dry wit, deep tech takes, and random thoughts that may or may not make sense. Proceed with caution or embrace the madness — your call.
